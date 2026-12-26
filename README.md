@@ -6,4 +6,4 @@ JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
 
 ## ✨ Inténtalo tu mismo ✨
 
-➡️ **https://victoranibalvargascoronel.github.io/INTRODUCCION-A-PYTHON-PARA-GEOLOGOS/**
+➡️ **[Click aquí]https://victoranibalvargascoronel.github.io/INTRODUCCION-A-PYTHON-PARA-GEOLOGOS/**
