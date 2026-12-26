@@ -1,9 +1,9 @@
-# JupyterLite Demo
+# Utilizaremos JupyterLite para vaer código sin instalar nada
 
 [![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
 
 JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
 
-## ✨ Try it in your browser ✨
+## ✨ Inténtalo tu mismo ✨
 
 ➡️ **https://victoranibalvargascoronel.github.io/INTRODUCCION-A-PYTHON-PARA-GEOLOGOS/**
